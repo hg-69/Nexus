@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEXUS — Enter the Void</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="hamdi.css?v=4">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursor-ring"></div>
+
+<!-- NAV -->
+
+<nav>
+  <div class="nav-logo">NEXUS</div>
+  <ul class="nav-links">
+    <li><a href="#characters">Characters</a></li>
+    <li><a href="#features">Features</a></li>
+    <li><a href="#world">World</a></li>
+    <li><a href="#cta">Play Now</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Enter</a>
+</nav>
+
+<!-- HERO -->
+
+<section id="hero">
+  <canvas id="hero-canvas"></canvas>
+  <div class="hero-content">
+    <p class="hero-label">// Season 7 — Fracture Protocol</p>
+    <h1 class="hero-title">
+      <span class="line1">Enter</span>
+      <span class="line2">The Void</span>
+    </h1>
+    <p class="hero-sub">A universe where legends are forged in darkness</p>
+    <div class="hero-buttons">
+      <a href="#cta" class="btn-primary">Play Free Now</a>
+      <a href="#characters" class="btn-secondary">Meet the Heroes</a>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+
+<div class="stats-bar">
+  <div class="stat-item"><div class="stat-num">48M+</div><div class="stat-label">Players</div></div>
+  <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Characters</div></div>
+  <div class="stat-item"><div class="stat-num">15</div><div class="stat-label">Realms</div></div>
+  <div class="stat-item"><div class="stat-num">4K</div><div class="stat-label">Ultra HD</div></div>
+  <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Live Events</div></div>
+</div>
+
+<!-- CHARACTERS -->
+
+<section id="characters">
+  <div class="characters-wrapper">
+    <div class="characters-header">
+      <p class="section-label">Roster</p>
+      <h2 class="section-title">Choose Your<br>Champion</h2>
+      <p class="section-desc">Three classes. Three destinies. Each character crafted with unique abilities to dominate every combat scenario.</p>
+      <button id="generate-all" class="btn-generate" type="button">
+        <span class="btn-generate-pulse"></span>
+        <span class="btn-generate-glyph">▶</span>
+        <span class="btn-generate-label">Generate All Characters</span>
+      </button>
+    </div>
+    <div class="characters-grid">
+
+
+  <!-- Card 1 -->
+  <div class="char-card">
+    <div class="char-canvas-wrap" id="wrap-c1">
+      <canvas id="char-canvas-1"></canvas>
+      <img class="char-image" id="char-image-1" src="https://imgcdn.stablediffusionweb.com/2026/5/12/9e5380d8-dbbc-4e1c-a110-f9668064d68b.webp" alt="Kalix - Void Walker" />
+      <div class="char-slot-empty">
+        <div class="slot-frame">
+          <span class="slot-corner tl"></span><span class="slot-corner tr"></span>
+          <span class="slot-corner bl"></span><span class="slot-corner br"></span>
+          <div class="slot-id">// SLOT 01</div>
+          <div class="slot-pulse"></div>
+          <div class="slot-status">Awaiting Signal</div>
+        </div>
+      </div>
+      <div class="char-reveal-flash"></div>
+      <div class="char-drag-hint">DRAG TO ROTATE</div>
+    </div>
+    <div class="char-info">
+      <div class="char-class">Void Walker</div>
+      <div class="char-name">Kalix</div>
+      <p class="char-desc">A dimensional assassin who tears through realities, leaving destruction and whispers of dark energy in her wake.</p>
+      <div class="char-stats">
+        <div class="char-stat-row">
+          <span class="char-stat-name">Speed</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:95%"></div></div>
+          <span class="char-stat-val">95</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Power</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:72%"></div></div>
+          <span class="char-stat-val">72</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Defense</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:45%"></div></div>
+          <span class="char-stat-val">45</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="char-card">
+    <div class="char-canvas-wrap" id="wrap-c2">
+      <canvas id="char-canvas-2"></canvas>
+      <img class="char-image" id="char-image-2" src="https://imgcdn.stablediffusionweb.com/2026/5/12/ce65aafb-55f6-4c48-bb86-41384e1a95ae.webp" alt="Theron - Iron Sentinel" />
+      <div class="char-slot-empty">
+        <div class="slot-frame">
+          <span class="slot-corner tl"></span><span class="slot-corner tr"></span>
+          <span class="slot-corner bl"></span><span class="slot-corner br"></span>
+          <div class="slot-id">// SLOT 02</div>
+          <div class="slot-pulse"></div>
+          <div class="slot-status">Awaiting Signal</div>
+        </div>
+      </div>
+      <div class="char-reveal-flash"></div>
+      <div class="char-drag-hint">DRAG TO ROTATE</div>
+    </div>
+    <div class="char-info">
+      <div class="char-class">Iron Sentinel</div>
+      <div class="char-name">Theron</div>
+      <p class="char-desc">An ancient war machine reawakened, clad in impenetrable alloy, standing between civilizations and obliteration.</p>
+      <div class="char-stats">
+        <div class="char-stat-row">
+          <span class="char-stat-name">Speed</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:38%"></div></div>
+          <span class="char-stat-val">38</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Power</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:88%"></div></div>
+          <span class="char-stat-val">88</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Defense</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:99%"></div></div>
+          <span class="char-stat-val">99</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="char-card">
+    <div class="char-canvas-wrap" id="wrap-c3">
+      <canvas id="char-canvas-3"></canvas>
+      <img class="char-image" id="char-image-3" src="https://imgcdn.stablediffusionweb.com/2026/5/12/bc23c0e1-f78d-4c92-826d-7be3bf406223.webp" alt="Lyria - Arcane Oracle" />
+      <div class="char-slot-empty">
+        <div class="slot-frame">
+          <span class="slot-corner tl"></span><span class="slot-corner tr"></span>
+          <span class="slot-corner bl"></span><span class="slot-corner br"></span>
+          <div class="slot-id">// SLOT 03</div>
+          <div class="slot-pulse"></div>
+          <div class="slot-status">Awaiting Signal</div>
+        </div>
+      </div>
+      <div class="char-reveal-flash"></div>
+      <div class="char-drag-hint">DRAG TO ROTATE</div>
+    </div>
+    <div class="char-info">
+      <div class="char-class">Arcane Oracle</div>
+      <div class="char-name">Lyria</div>
+      <p class="char-desc">A cosmic sorcerer who bends reality and channels stellar energy into devastating arcane volleys from afar.</p>
+      <div class="char-stats">
+        <div class="char-stat-row">
+          <span class="char-stat-name">Speed</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:65%"></div></div>
+          <span class="char-stat-val">65</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Power</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:97%"></div></div>
+          <span class="char-stat-val">97</span>
+        </div>
+        <div class="char-stat-row">
+          <span class="char-stat-name">Defense</span>
+          <div class="char-stat-bar"><div class="char-stat-fill" style="width:52%"></div></div>
+          <span class="char-stat-val">52</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+  </div>
+</section>
+
+<!-- FEATURES -->
+
+<section id="features">
+  <div class="features-animated-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  <div class="features-wrapper">
+    <div class="features-canvas-wrap">
+      <div class="corner corner-tl"></div>
+      <div class="corner corner-tr"></div>
+      <div class="corner corner-bl"></div>
+      <div class="corner corner-br"></div>
+      <canvas id="features-canvas"></canvas>
+    </div>
+    <div>
+      <p class="section-label">Core Mechanics</p>
+      <h2 class="section-title">Built for<br>Combat</h2>
+      <div class="features-list">
+        <div class="feature-item">
+          <div class="feature-icon">⚡</div>
+          <div class="feature-text">
+            <h3>Neural Combat AI</h3>
+            <p>Adaptive enemies that learn your tactics and evolve their strategies in real-time using machine learning combat trees.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🌐</div>
+          <div class="feature-text">
+            <h3>Cross-Realm PvP</h3>
+            <p>Seamless 256-player warfare across procedurally generated dimensional fractures. No loading screens, no borders.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🔮</div>
+          <div class="feature-text">
+            <h3>Ability Forge System</h3>
+            <p>Combine 500+ ability shards to craft entirely unique power sets. No two builds will ever be alike.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎯</div>
+          <div class="feature-text">
+            <h3>Precision Ray Tracing</h3>
+            <p>Ray-traced global illumination at 4K/120fps. Every shadow, reflection, and neon glow rendered with cinematic fidelity.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">👑</div>
+          <div class="feature-text">
+            <h3>Immortal Rank System</h3>
+            <p>Dynamic competitive tiers with seasonal resets. Climb from Novice to Godlike. Exclusive cosmetics, rewards, and prestige titles unlock at every threshold.</p>
+          </div>
+        </div>
+  </div>
+</section>
+
+<!-- WORLD -->
+
+<section id="world">
+  <div class="world-wrapper">
+    <p class="section-label">Environment</p>
+    <h2 class="section-title">Explore the<br>Shattered Cosmos</h2>
+    <p class="section-desc">15 interconnected realms, each with unique physics, biomes, and civilizations teetering on the edge of collapse.</p>
+    <canvas id="world-canvas"></canvas>
+  </div>
+</section>
+
+<!-- CTA -->
+
+<section id="cta">
+  <div class="cta-wrapper">
+    <div class="cta-glyph">N</div>
+    <h2 class="cta-title">Your Legend<br><span class="accent">Begins Now</span></h2>
+    <p class="cta-sub">Join 48 million warriors across the void. Free to play. Free to dominate. The fracture is calling.</p>
+    <div class="cta-buttons">
+      <a href="#" class="btn-lg btn-lg-primary">Play Free — PC</a>
+      <a href="#" class="btn-lg btn-lg-ghost">Watch Trailer</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="footer-logo">NEXUS</div>
+  <div class="footer-copy">© 2026 Nexus Studios. All rights reserved.</div>
+</footer>
+
+<script src="hamdi.js?v=4"></script>
+
+</body>
+</html>

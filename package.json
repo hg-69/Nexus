@@ -1,0 +1,12 @@
+{
+  "name": "nexus-character-generator",
+  "version": "1.0.0",
+  "description": "Generate realistic character artwork for NEXUS using OpenAI DALL-E",
+  "main": "generate-characters.js",
+  "scripts": {
+    "generate": "node generate-characters.js"
+  },
+  "dependencies": {
+    "openai": "^4.52.0"
+  }
+}
